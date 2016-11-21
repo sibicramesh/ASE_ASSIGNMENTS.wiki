@@ -6,7 +6,7 @@
 ### SplashScreen:
 
 Application Loading screen.
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/SplashScreen.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/SplashScreen.jpg)
 
 ### Cordova Plugins:
 
@@ -18,36 +18,36 @@ Used **three** Cordova plugins
 Code that shows Cordova plugin functions in **AngularJS**
 
 app.js
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Cordova.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Cordova.jpg)
 
 ### Login:
 
 Referred some samples in Internet and designed using Brackets.
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Login.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Login.jpg)
 
 An alert box appears when the user enters wrong credentials.
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Login_failed.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Login_failed.jpg)
 
 Used **YSlow** to analyze the performance of Login page
 
 Grade and Statistics
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Login_YSlow_Grade.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Login_YSlow_Grade.jpg)
 
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Login_YSlow_Statistics.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Login_YSlow_Statistics.jpg)
 
 ### Register:
 
 Register page created as per the guidelines in LAB5
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Register.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Register.jpg)
 
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Register_filled.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Register_filled.jpg)
 
 Used YSlow to analyze the performance of Register page
 
 Grade and Statistics
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Register_YSlow_Grade.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Register_YSlow_Grade.jpg)
 
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Register_YSlow_Statistics.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Register_YSlow_Statistics.jpg)
 
 ### Home:
 
@@ -61,39 +61,39 @@ Used Vibration(Cordova) plugin
 Used InAppBrowser(Cordova) plugin
 * When the "Find meaning" button is clicked, a browser will open within the application, redirects to the _http://www.dictionary.com/_ which shows the meaning/definition of the text given by the User.
 
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Home.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Home.jpg)
 
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Home_2.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Home_2.jpg)
 
 When the "Convert" button is clicked a drop down list box which has a list of Languages appears.
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Home_3.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Home_3.jpg)
 
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Home_4.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Home_4.jpg)
 
 When the "Find meaning" button is clicked a browser appears which shows the meaning of the text from http://www.dictionary.com/
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Home_5.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Home_5.jpg)
 
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Home_6.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Home_6.jpg)
 
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Home_7.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Home_7.jpg)
 
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Home_8.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Home_8.jpg)
 
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Home_9.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Home_9.jpg)
 
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Home_10.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Home_10.jpg)
 
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Home_11.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Home_11.jpg)
 
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Home_12.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Home_12.jpg)
 
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Home_13.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Home_13.jpg)
 
 
 Used YSlow to analyze the performance of Home page
 
 Grade and Statistics
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Home_YSlow_Grade.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Home_YSlow_Grade.jpg)
 
-![](https://github.com/sibicramesh/LAB7/blob/master/Documentation/Home_YSlow_Statistics.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_7/Documentation/Home_YSlow_Statistics.jpg)
 

@@ -53,6 +53,6 @@ Deploy your application on to Amazon instance and share the URL
 
 Application Uploaded into AWS as WAR file using Eclipse IDE.
 
-![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Documentation/AWS.png)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_10/Documentation/AWS.png)
 
 URL - http://lab10.muw6k3e2te.us-west-2.elasticbeanstalk.com/

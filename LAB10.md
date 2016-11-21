@@ -21,29 +21,29 @@ Use this REST services and create Web Application which should have following fe
 
 Created SignUp Page which when clicked will store the User details in MongoDB(MLab)
 
-![](https://github.com/sibicramesh/LAB10/blob/master/Documentation/SignUp.png)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_10/Documentation/SignUp.png)
 
-![](https://github.com/sibicramesh/LAB10/blob/master/Documentation/SignUp_Filled.png)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_10/Documentation/SignUp_Filled.png)
 
 User Details 
-![](https://github.com/sibicramesh/LAB10/blob/master/Documentation/Users_MLab.png)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_10/Documentation/Users_MLab.png)
 
 User Details are Displayed when we click Login Button
 
-![](https://github.com/sibicramesh/LAB10/blob/master/Documentation/User_List.png)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_10/Documentation/User_List.png)
 
 Options for Updating the User Details or Deleting the Record was created
 
-![](https://github.com/sibicramesh/LAB10/blob/master/Documentation/Update.png)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_10/Documentation/Update.png)
 
 After the Update Button is clicked the User details are changed
-![](https://github.com/sibicramesh/LAB10/blob/master/Documentation/Update_After.png)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_10/Documentation/Update_After.png)
 
 To Delete the same Used Click the **Check Box** once to Copy the same ID to Delete Text field
-![](https://github.com/sibicramesh/LAB10/blob/master/Documentation/Delete.png)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_10/Documentation/Delete.png)
 
 After Deleting the Record
-![](https://github.com/sibicramesh/LAB10/blob/master/Documentation/Delete_After.png)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_10/Documentation/Delete_After.png)
 
 ## Question:
 
@@ -53,6 +53,6 @@ Deploy your application on to Amazon instance and share the URL
 
 Application Uploaded into AWS as WAR file using Eclipse IDE.
 
-![](https://github.com/sibicramesh/LAB10/blob/master/Documentation/AWS.png)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Documentation/AWS.png)
 
 URL - http://lab10.muw6k3e2te.us-west-2.elasticbeanstalk.com/

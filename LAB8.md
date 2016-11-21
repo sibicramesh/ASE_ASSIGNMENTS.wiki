@@ -11,29 +11,29 @@ Implement a web server proxy (related to your own project) to integrate data fro
 
 Decimal to Binary Conversion
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/Service_1.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/Service_1.jpg)
 
 ### Service 2
 
 Binary to Hexadecimal Conversion
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/Service_2.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/Service_2.jpg)
 
 ### MashUp of the above two services(Server-Side)
 
 * A new Class is created that Mashes Up the two services created. 
 * The entire program is cropped to display in a single page(notepad).
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/Service_Integration.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/Service_Integration.jpg)
 
 The output is returned in **JSON**
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/JSON_1.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/JSON_1.jpg)
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/JSON_1_Response.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/JSON_1_Response.jpg)
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/JSON_2.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/JSON_2.jpg)
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/JSON_2_Response.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/JSON_2_Response.jpg)
 
 ### Parsing and Displaying in HTML Page
 
@@ -41,19 +41,19 @@ The JSON which is generated in the server is parsed into the HTML.
 
 Code which shows the parsing of the JSON coded in **AnuglarJS**
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/AngularJS.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/AngularJS.jpg)
 
 HTML Page
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/Parse.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/Parse.jpg)
 
 **UI** is created to improve user interactions by making colors attractive.
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/App_1.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/App_1.jpg)
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/App_2.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/App_2.jpg)
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/App_3.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/App_3.jpg)
 
 ## Question 2:
 
@@ -62,20 +62,20 @@ Write at least two suitable Junit Test cases for the classes created.
 ## Answer
 
 ### Service 1 Junit Testing
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/Test_1.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/Test_1.jpg)
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/Test_1_Pass.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/Test_1_Pass.jpg)
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/Test_1_Fail_1.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/Test_1_Fail_1.jpg)
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/Test_1_Fail_2.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/Test_1_Fail_2.jpg)
 
 ### Service 2 Junit Testing
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/Test_2.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/Test_2.jpg)
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/Test_2_Pass.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/Test_2_Pass.jpg)
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/Test_2_Fail_1.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/Test_2_Fail_1.jpg)
 
-![](https://github.com/sibicramesh/LAB8/blob/master/Documentation/Test_2_Fail_2.jpg)
+![](https://github.com/sibicramesh/ASE_ASSIGNMENTS/blob/master/Lab_8/Documentation/Test_2_Fail_2.jpg)
 
